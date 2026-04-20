@@ -1,0 +1,70 @@
+<!-- 
+  FOOTER - PREMIER PRESSURE WASHING STYLE
+  Clean 3-column footer with gradient background
+  Best for: Service businesses, contractors, modern sites
+  Requires: footer-premier-style.css, Font Awesome for social icons
+-->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <!-- Business Info Column -->
+            <div class="footer-info">
+                <h3>{{BUSINESS_NAME}}</h3>
+                <p>{{BUSINESS_DESCRIPTION}}</p>
+                <p>Phone: <a href="tel:{{PHONE_NUMBER}}">{{PHONE_DISPLAY}}</a></p>
+                <p>Address: {{ADDRESS_LINE_1}}<br>{{ADDRESS_LINE_2}}</p>
+            </div>
+            
+            <!-- Quick Links Column -->
+            <div class="footer-nav">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="{{LINK_1_URL}}">{{LINK_1_TEXT}}</a></li>
+                    <li><a href="{{LINK_2_URL}}">{{LINK_2_TEXT}}</a></li>
+                    <li><a href="{{LINK_3_URL}}">{{LINK_3_TEXT}}</a></li>
+                    <li><a href="{{LINK_4_URL}}">{{LINK_4_TEXT}}</a></li>
+                </ul>
+            </div>
+            
+            <!-- Social Media Column -->
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="{{FACEBOOK_URL}}" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; {{YEAR}} {{BUSINESS_NAME}}. All rights reserved.</p>
+            <p>Built and Powered by <a href="{{BUILDER_URL}}" target="_blank" rel="noopener noreferrer">{{BUILDER_NAME}}</a></p>
+        </div>
+    </div>
+</footer>
+
+<!-- VARIABLES TO REPLACE:
+  {{BUSINESS_NAME}} - Your business name
+  {{BUSINESS_DESCRIPTION}} - Short business description
+  {{PHONE_NUMBER}} - Phone without formatting (e.g., "4055551234")
+  {{PHONE_DISPLAY}} - Phone with formatting (e.g., "(405) 555-1234")
+  {{ADDRESS_LINE_1}} - First line of address
+  {{ADDRESS_LINE_2}} - Second line (City, State, Zip)
+  {{LINK_X_URL}} - Footer link URLs
+  {{LINK_X_TEXT}} - Footer link text
+  {{FACEBOOK_URL}} - Facebook page URL
+  {{INSTAGRAM_URL}} - Instagram profile URL
+  {{YEAR}} - Current year
+  {{BUILDER_URL}} - Website builder/agency URL (optional, remove if not needed)
+  {{BUILDER_NAME}} - Website builder/agency name (optional)
+  
+  NOTE: You can add more social links by duplicating the <a> tags
+  NOTE: Remove the builder credit line if you don't want it
+-->
+
+

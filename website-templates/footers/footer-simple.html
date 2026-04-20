@@ -1,0 +1,37 @@
+<!-- 
+  SIMPLE FOOTER TEMPLATE
+  Clean footer with business info and contact details
+  Best for: Most service businesses
+-->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>About {{BUSINESS_NAME}}</h3>
+      <p>{{BUSINESS_DESCRIPTION}} <a href="{{LINK_URL}}">{{LINK_TEXT}}</a>.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Contact Info</h3>
+      <p><i data-lucide="map-pin"></i> {{ADDRESS}}</p>
+      <p><i data-lucide="phone"></i> <a href="tel:{{PHONE_NUMBER}}">{{PHONE_DISPLAY}}</a></p>
+      <p><i data-lucide="clock"></i> {{HOURS}}</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; {{YEAR}} {{BUSINESS_NAME}} - {{TAGLINE}}. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- VARIABLES TO REPLACE:
+  {{BUSINESS_NAME}} - Your business name
+  {{BUSINESS_DESCRIPTION}} - Short description of your business
+  {{LINK_URL}} - URL for additional info (e.g., "locations.html")
+  {{LINK_TEXT}} - Text for link (e.g., "View all our service areas")
+  {{ADDRESS}} - Full business address
+  {{PHONE_NUMBER}} - Phone without formatting (e.g., "4055551234")
+  {{PHONE_DISPLAY}} - Phone with formatting (e.g., "405-555-1234")
+  {{HOURS}} - Business hours (e.g., "Mon-Fri: 8:00 AM - 5:00 PM")
+  {{YEAR}} - Current year (e.g., "2025")
+  {{TAGLINE}} - Business tagline or description
+-->
+
+

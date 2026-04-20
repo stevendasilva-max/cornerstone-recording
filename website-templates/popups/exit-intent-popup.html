@@ -1,0 +1,47 @@
+<!-- 
+  EXIT INTENT POPUP (from edmond-concrete)
+  Captures user attention when they're about to leave
+  Requires: exit-intent-popup.css and exit-intent-popup.js
+-->
+<div id="exit-intent-popup" class="popup-overlay">
+  <div class="popup-content">
+    <button class="popup-close" aria-label="Close popup">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <h3>{{POPUP_HEADLINE}}</h3>
+    <p>{{POPUP_DESCRIPTION}}</p>
+    <form id="exit-intent-form" action="{{FORM_ACTION}}" method="POST">
+      <div class="form-group">
+        <label for="exit-phone">
+          <i data-lucide="phone"></i>
+          {{FORM_LABEL}}
+        </label>
+        <input type="tel" name="phone" id="exit-phone" placeholder="{{FORM_PLACEHOLDER}}" required>
+      </div>
+      <button type="submit" class="button">
+        <i data-lucide="phone-call"></i>
+        {{BUTTON_TEXT}}
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- VARIABLES TO REPLACE:
+  {{POPUP_HEADLINE}} - Main popup headline (e.g., "Wait! Get Your Free Quote")
+  {{POPUP_DESCRIPTION}} - Description text
+  {{FORM_ACTION}} - Form submission URL (e.g., Formspree endpoint)
+  {{FORM_LABEL}} - Input field label (e.g., "Phone Number")
+  {{FORM_PLACEHOLDER}} - Input placeholder text
+  {{BUTTON_TEXT}} - Submit button text (e.g., "Get My Free Quote")
+  
+  USAGE:
+  1. Include this HTML at the end of your <body> tag
+  2. Include exit-intent-popup.css in your CSS
+  3. Include exit-intent-popup.js at the end of your page
+  4. Initialize with: new ExitIntentPopup();
+-->
+
+

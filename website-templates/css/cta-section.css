@@ -1,0 +1,132 @@
+/* 
+  CTA SECTION STYLES (from premier-pressure-washing)
+  Clean call-to-action section
+*/
+
+/* Variables - customize these! */
+:root {
+    --primary-color: #022A53;
+    --accent-color: #FECC00;
+    --accent-dark: #E6B800;
+    --text-color: #1A1A1A;
+    --space-4: 1.5rem;
+    --space-5: 2rem;
+    --radius-md: 8px;
+}
+
+/* CTA Section */
+.cta-section {
+    background: #F3F4F6;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.cta-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+.cta-section p {
+    color: var(--text-color);
+    margin-bottom: 2.5rem;
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* CTA Buttons Container */
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/* Primary Button */
+.cta-section .btn-primary {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    border: none;
+    font-size: 1.125rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cta-section .btn-primary:hover {
+    background-color: var(--accent-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Secondary Button */
+.cta-section .btn-secondary {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: 2px solid var(--primary-color);
+    font-size: 1.125rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.cta-section .btn-secondary:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    border-color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .cta-section {
+        padding: 3rem 1rem;
+    }
+    
+    .cta-section h2 {
+        font-size: 1.75rem;
+    }
+    
+    .cta-section p {
+        font-size: 1.05rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .cta-section .btn-primary,
+    .cta-section .btn-secondary {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .cta-section .btn-primary,
+    .cta-section .btn-secondary {
+        transition: none;
+    }
+    
+    .cta-section .btn-primary:hover,
+    .cta-section .btn-secondary:hover {
+        transform: none;
+    }
+}
+
+

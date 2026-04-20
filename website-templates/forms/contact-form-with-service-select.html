@@ -1,0 +1,105 @@
+<!-- 
+  CONTACT FORM WITH SERVICE SELECTION
+  Form with dropdown for service selection
+  Best for: Service businesses with multiple offerings
+  Requires: contact-form.css
+-->
+<section class="contact" id="contact-form">
+    <div class="container">
+        <h2>{{FORM_HEADING}}</h2>
+        <p>{{FORM_DESCRIPTION}}</p>
+        <form action="{{FORMSPREE_ENDPOINT}}" method="POST" class="contact-form">
+            <input type="hidden" name="_subject" value="New Quote Request from Website">
+            <input type="hidden" name="_format" value="json">
+            
+            <!-- Service Selection -->
+            <div class="form-group">
+                <label for="service-needed">
+                    <i data-lucide="hammer"></i>
+                    Service Needed
+                </label>
+                <select name="service-needed" id="service-needed" required>
+                    <option value="">Select Service</option>
+                    <option value="{{SERVICE_1}}">{{SERVICE_1}}</option>
+                    <option value="{{SERVICE_2}}">{{SERVICE_2}}</option>
+                    <option value="{{SERVICE_3}}">{{SERVICE_3}}</option>
+                    <option value="{{SERVICE_4}}">{{SERVICE_4}}</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            
+            <!-- Project Size (Optional) -->
+            <div class="form-group">
+                <label for="project-size">
+                    <i data-lucide="square"></i>
+                    {{SIZE_LABEL}}
+                </label>
+                <select name="project-size" id="project-size" required>
+                    <option value="">{{SIZE_PLACEHOLDER}}</option>
+                    <option value="{{SIZE_OPTION_1}}">{{SIZE_OPTION_1}}</option>
+                    <option value="{{SIZE_OPTION_2}}">{{SIZE_OPTION_2}}</option>
+                    <option value="{{SIZE_OPTION_3}}">{{SIZE_OPTION_3}}</option>
+                </select>
+            </div>
+            
+            <!-- Name -->
+            <div class="form-group">
+                <label for="your-name">
+                    <i data-lucide="user"></i>
+                    Name
+                </label>
+                <input type="text" name="name" id="your-name" placeholder="First and Last" required>
+            </div>
+            
+            <!-- Phone -->
+            <div class="form-group">
+                <label for="your-phone">
+                    <i data-lucide="phone"></i>
+                    Phone Number
+                </label>
+                <input type="tel" name="phone" id="your-phone" placeholder="Your Phone Number" required>
+            </div>
+            
+            <!-- Email -->
+            <div class="form-group">
+                <label for="your-email">
+                    <i data-lucide="mail"></i>
+                    Email
+                </label>
+                <input type="email" name="email" id="your-email" placeholder="Your Email" required>
+            </div>
+            
+            <!-- Additional Details -->
+            <div class="form-group">
+                <label for="details">
+                    <i data-lucide="message-square"></i>
+                    Additional Details (Optional)
+                </label>
+                <textarea name="details" id="details" rows="4" placeholder="Tell us more about your project..."></textarea>
+            </div>
+            
+            <!-- Submit Button -->
+            <button type="submit" class="button">
+                <i data-lucide="send"></i>
+                {{BUTTON_TEXT}}
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- VARIABLES TO REPLACE:
+  {{FORM_HEADING}} - Form heading
+  {{FORM_DESCRIPTION}} - Form description
+  {{FORMSPREE_ENDPOINT}} - Formspree endpoint
+  {{SERVICE_X}} - Service options
+  {{SIZE_LABEL}} - Label for size field (e.g., "Approximate Size (sq ft) of Project")
+  {{SIZE_PLACEHOLDER}} - Placeholder for size dropdown
+  {{SIZE_OPTION_X}} - Size options
+  {{BUTTON_TEXT}} - Submit button text
+  
+  NOTE: This form uses Lucide icons. Include Lucide if you want the icons:
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
+-->
+
+

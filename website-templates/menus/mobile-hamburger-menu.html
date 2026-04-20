@@ -1,0 +1,60 @@
+<!-- 
+  MOBILE HAMBURGER MENU (standardized from multiple sites)
+  Clean, accessible mobile navigation
+  Best for: All responsive websites
+  Requires: mobile-hamburger-menu.css and mobile-hamburger-menu.js
+-->
+
+<!-- Hamburger Button (inside your header) -->
+<button class="mobile-menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<!-- Mobile Navigation Overlay -->
+<div class="menu-overlay"></div>
+
+<!-- Mobile Navigation Panel -->
+<nav class="mobile-nav">
+    <div class="mobile-nav-header">
+        <a href="index.html" class="mobile-nav-logo">
+            <img src="{{LOGO_PATH}}" alt="{{BUSINESS_NAME}}" width="120">
+        </a>
+        <button class="mobile-menu-close" aria-label="Close Menu">&times;</button>
+    </div>
+    <ul class="mobile-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="{{LINK_1_URL}}">{{LINK_1_TEXT}}</a></li>
+        <li><a href="{{LINK_2_URL}}">{{LINK_2_TEXT}}</a></li>
+        <li><a href="{{LINK_3_URL}}">{{LINK_3_TEXT}}</a></li>
+        <li><a href="{{LINK_4_URL}}">{{LINK_4_TEXT}}</a></li>
+        <li><a href="#contact" class="mobile-cta">{{CTA_TEXT}}</a></li>
+    </ul>
+</nav>
+
+<!-- VARIABLES TO REPLACE:
+  {{LOGO_PATH}} - Path to your logo
+  {{BUSINESS_NAME}} - Business name for alt text
+  {{LINK_X_URL}} - Navigation link URLs
+  {{LINK_X_TEXT}} - Navigation link text
+  {{CTA_TEXT}} - CTA button text
+  
+  USAGE:
+  1. Place hamburger button inside your header
+  2. Place overlay and mobile-nav at end of header or start of body
+  3. Include mobile-hamburger-menu.css
+  4. Include mobile-hamburger-menu.js
+  5. Adjust breakpoint in CSS if needed (default: 768px)
+  
+  FEATURES:
+  - Smooth slide-in animation
+  - Click outside to close
+  - ESC key to close
+  - Close button
+  - Animated hamburger icon
+  - Dark overlay
+  - Accessible (keyboard navigation)
+-->
+
+

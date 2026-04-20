@@ -1,0 +1,58 @@
+<!-- 
+  SIMPLE HEADER TEMPLATE
+  Clean, professional header with logo and navigation
+  Best for: Service businesses, local contractors, professional services
+-->
+<header class="site-header">
+  <div class="inside-header">
+    <div class="site-logo">
+      <a href="index.html">
+        <img src="{{LOGO_PATH}}" alt="{{BUSINESS_NAME}}" width="140">
+      </a>
+    </div>
+    <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+      <i data-lucide="menu"></i>
+    </button>
+    <nav class="main-navigation">
+      <ul class="main-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="{{LINK_1_URL}}">{{LINK_1_TEXT}}</a></li>
+        <li><a href="{{LINK_2_URL}}">{{LINK_2_TEXT}}</a></li>
+        <li><a href="{{LINK_3_URL}}">{{LINK_3_TEXT}}</a></li>
+        <li><a href="#contact-form" class="button">{{CTA_TEXT}}</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div class="menu-overlay"></div>
+<nav class="mobile-nav">
+  <div class="mobile-nav-header">
+    <a href="index.html" class="mobile-nav-logo">
+      <img src="{{LOGO_PATH}}" alt="{{BUSINESS_NAME}}" width="120">
+    </a>
+    <button class="mobile-menu-close" aria-label="Close Menu">&times;</button>
+  </div>
+  <ul class="main-nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="{{LINK_1_URL}}">{{LINK_1_TEXT}}</a></li>
+    <li><a href="{{LINK_2_URL}}">{{LINK_2_TEXT}}</a></li>
+    <li><a href="{{LINK_3_URL}}">{{LINK_3_TEXT}}</a></li>
+    <li><a href="#contact-form" class="button">{{CTA_TEXT}}</a></li>
+  </ul>
+</nav>
+
+<!-- VARIABLES TO REPLACE:
+  {{LOGO_PATH}} - Path to your logo image (e.g., "images/logo.png")
+  {{BUSINESS_NAME}} - Your business name for alt text
+  {{LINK_1_URL}} - First navigation link URL
+  {{LINK_1_TEXT}} - First navigation link text
+  {{LINK_2_URL}} - Second navigation link URL
+  {{LINK_2_TEXT}} - Second navigation link text
+  {{LINK_3_URL}} - Third navigation link URL
+  {{LINK_3_TEXT}} - Third navigation link text
+  {{CTA_TEXT}} - Call-to-action button text (e.g., "Get Quote")
+-->
+
+

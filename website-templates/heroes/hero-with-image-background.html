@@ -1,0 +1,35 @@
+<!-- 
+  HERO SECTION WITH IMAGE BACKGROUND
+  Full-width hero with background image and CTAs
+  Best for: Home pages, landing pages
+-->
+<section class="hero-section" style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.7)), url('{{HERO_IMAGE_PATH}}'); background-position: center; background-size: cover;">
+  <div class="hero-content">
+    <h1 class="hero-title">{{HERO_HEADLINE}}</h1>
+    <p class="hero-description">{{HERO_DESCRIPTION}}</p>
+    <div class="hero-buttons">
+      <a href="{{PRIMARY_CTA_LINK}}" class="button">
+        <i data-lucide="{{PRIMARY_CTA_ICON}}"></i>
+        {{PRIMARY_CTA_TEXT}}
+      </a>
+      <a href="{{SECONDARY_CTA_LINK}}" class="button secondary">
+        <i data-lucide="{{SECONDARY_CTA_ICON}}"></i>
+        {{SECONDARY_CTA_TEXT}}
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- VARIABLES TO REPLACE:
+  {{HERO_IMAGE_PATH}} - Path to hero background image
+  {{HERO_HEADLINE}} - Main headline (H1)
+  {{HERO_DESCRIPTION}} - Subheading/description
+  {{PRIMARY_CTA_LINK}} - Primary button link (e.g., "#contact-form")
+  {{PRIMARY_CTA_ICON}} - Lucide icon name (e.g., "clipboard-check")
+  {{PRIMARY_CTA_TEXT}} - Primary button text
+  {{SECONDARY_CTA_LINK}} - Secondary button link (e.g., "tel:4055551234")
+  {{SECONDARY_CTA_ICON}} - Lucide icon name (e.g., "phone")
+  {{SECONDARY_CTA_TEXT}} - Secondary button text
+-->
+
+

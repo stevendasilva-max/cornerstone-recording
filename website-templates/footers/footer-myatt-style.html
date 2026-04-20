@@ -1,0 +1,85 @@
+<!-- 
+  FOOTER - MYATT LAND GROUP STYLE
+  Professional 4-column footer with logo, contact, links, and social
+  Best for: Professional services, real estate, established businesses
+  Requires: footer-myatt-style.css, Font Awesome for social icons
+-->
+<footer>
+    <div class="footer-content">
+        <!-- Logo Column -->
+        <div class="footer-logo">
+            <img src="{{LOGO_PATH}}" alt="{{BUSINESS_NAME}} Logo" width="200" height="67">
+        </div>
+        
+        <!-- Contact Column -->
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p><a href="{{GOOGLE_MAPS_LINK}}" target="_blank" rel="noopener">{{ADDRESS_LINE_1}}<br>{{ADDRESS_LINE_2}}</a></p>
+            <p><a href="tel:{{PHONE_NUMBER}}">{{PHONE_DISPLAY}}</a></p>
+            <p><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+        </div>
+        
+        <!-- Links Column -->
+        <div class="footer-links">
+            <h3>Resources</h3>
+            <ul>
+                <li><a href="{{LINK_1_URL}}">{{LINK_1_TEXT}}</a></li>
+                <li><a href="{{LINK_2_URL}}">{{LINK_2_TEXT}}</a></li>
+                <li><a href="{{LINK_3_URL}}">{{LINK_3_TEXT}}</a></li>
+                <li><a href="{{LINK_4_URL}}">{{LINK_4_TEXT}}</a></li>
+            </ul>
+        </div>
+        
+        <!-- Social Column -->
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+                <a href="{{FACEBOOK_URL}}" target="_blank" rel="noopener" class="social-link" aria-label="Visit our Facebook page">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="{{LINKEDIN_URL}}" target="_blank" rel="noopener" class="social-link" aria-label="Visit our LinkedIn page">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            
+            <!-- Optional: Partner/Affiliate Logo -->
+            <div class="west-main-logo">
+                <a href="{{PARTNER_URL}}" target="_blank" rel="noopener" aria-label="{{PARTNER_NAME}}">
+                    <img src="{{PARTNER_LOGO_PATH}}" alt="{{PARTNER_NAME}} Logo" width="150" height="50">
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <p>&copy; {{YEAR}} {{BUSINESS_NAME}}. All rights reserved.</p>
+        <p class="evolve-credit">Built and Powered by <a href="{{BUILDER_URL}}" target="_blank" rel="noopener">{{BUILDER_NAME}}</a></p>
+    </div>
+</footer>
+
+<!-- VARIABLES TO REPLACE:
+  {{LOGO_PATH}} - Path to your logo image
+  {{BUSINESS_NAME}} - Your business name
+  {{GOOGLE_MAPS_LINK}} - Google Maps link to your address
+  {{ADDRESS_LINE_1}} - First line of address
+  {{ADDRESS_LINE_2}} - Second line (City, State, Zip)
+  {{PHONE_NUMBER}} - Phone without formatting (e.g., "4055551234")
+  {{PHONE_DISPLAY}} - Phone with formatting (e.g., "(405) 555-1234")
+  {{EMAIL}} - Business email
+  {{LINK_X_URL}} - Footer link URLs
+  {{LINK_X_TEXT}} - Footer link text
+  {{FACEBOOK_URL}} - Facebook page URL
+  {{LINKEDIN_URL}} - LinkedIn page URL
+  {{PARTNER_URL}} - Partner/affiliate link (optional, remove if not needed)
+  {{PARTNER_LOGO_PATH}} - Partner logo path (optional)
+  {{PARTNER_NAME}} - Partner name (optional)
+  {{YEAR}} - Current year
+  {{BUILDER_URL}} - Website builder/agency URL (optional, remove if not needed)
+  {{BUILDER_NAME}} - Website builder/agency name (optional)
+  
+  NOTE: Remove the "west-main-logo" div if you don't have a partner logo
+  NOTE: Remove the "evolve-credit" paragraph if you don't want builder credit
+-->
+
+

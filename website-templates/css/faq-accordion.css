@@ -1,0 +1,146 @@
+/* 
+  FAQ ACCORDION STYLES (from premier-pressure-washing)
+  Clean, modern accordion with smooth animations
+*/
+
+/* Variables - customize these! */
+:root {
+    --primary-color: #022A53;
+    --accent-color: #FECC00;
+    --secondary-accent: #FAF9F6;
+    --off-white: #FAF9F6;
+    --text-color: #1A1A1A;
+    --border-color: #E5E5E5;
+    --white: #FFFFFF;
+    --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+}
+
+/* FAQ Section */
+.faq {
+    background: var(--off-white);
+    padding: 6rem 0 4rem 0;
+}
+
+.faq h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 3rem;
+}
+
+/* Accordion Container */
+.accordion {
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 8px 32px rgba(2, 42, 83, 0.08);
+    background: var(--white);
+    overflow: hidden;
+}
+
+/* Separator Between Items */
+.accordion-item + .accordion-item {
+    border-top: 1px solid var(--border-color);
+}
+
+/* Question Button */
+.accordion-header {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    outline: none;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    padding: 1.5rem 2rem;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Arrow Icon */
+.accordion-header::after {
+    content: '\25BC'; /* Down arrow */
+    font-size: 1.1rem;
+    color: var(--accent-color);
+    margin-left: auto;
+    transition: transform 0.3s;
+}
+
+/* Active State */
+.accordion-header.active {
+    background: var(--secondary-accent);
+    color: var(--accent-color);
+}
+
+/* Rotate Arrow When Open */
+.accordion-header.active::after {
+    transform: rotate(180deg);
+}
+
+/* Answer Container */
+.accordion-body {
+    background: var(--white);
+    color: var(--text-color);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    padding: 0 2rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Add Padding When Open */
+.accordion-header.active + .accordion-body {
+    padding-bottom: 1.5rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .faq {
+        padding: 3rem 0 2rem 0;
+    }
+    
+    .faq h2 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .accordion {
+        max-width: 100%;
+        border-radius: var(--radius-md);
+    }
+    
+    .accordion-header {
+        font-size: 1.1rem;
+        padding: 1.25rem 1rem;
+    }
+    
+    .accordion-body {
+        font-size: 1rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .accordion-header.active + .accordion-body {
+        padding-bottom: 1.25rem;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .accordion-header,
+    .accordion-body,
+    .accordion-header::after {
+        transition: none;
+    }
+}
+
+

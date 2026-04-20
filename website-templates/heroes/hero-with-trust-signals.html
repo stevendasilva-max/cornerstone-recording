@@ -1,0 +1,64 @@
+<!-- 
+  HERO WITH TRUST SIGNALS
+  Hero section followed by trust badges and reviews
+  Best for: Building credibility on home page
+-->
+<section class="hero fade-in-up" style="background-image: url('{{HERO_IMAGE_PATH}}');">
+  <div class="hero-content">
+    <h1 class="parallax">{{HERO_HEADLINE}}</h1>
+    <p class="parallax">{{HERO_DESCRIPTION}}</p>
+    <div class="cta-buttons parallax">
+      <a href="{{PRIMARY_CTA_LINK}}" class="cta">{{PRIMARY_CTA_TEXT}}</a>
+      <a href="{{SECONDARY_CTA_LINK}}" class="cta secondary">{{SECONDARY_CTA_TEXT}}</a>
+    </div>
+  </div>
+</section>
+
+<!-- Trust & Social Proof Section -->
+<section class="trust-social-proof" aria-label="Trust and Social Proof">
+  <div class="trust-container">
+    <h2 class="trust-headline">{{TRUST_HEADLINE}}</h2>
+    <div class="trust-rating-row">
+      <span class="trust-stars" aria-label="5 out of 5 stars">
+        <svg width="120" height="24" viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g>
+            <polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" fill="#F5B301"/>
+            <polygon points="36,2 39,9 46,9 40,14 42,21 36,17 30,21 32,14 26,9 33,9" fill="#F5B301"/>
+            <polygon points="60,2 63,9 70,9 64,14 66,21 60,17 54,21 56,14 50,9 57,9" fill="#F5B301"/>
+            <polygon points="84,2 87,9 94,9 88,14 90,21 84,17 78,21 80,14 74,9 81,9" fill="#F5B301"/>
+            <polygon points="108,2 111,9 118,9 112,14 114,21 108,17 102,21 104,14 98,9 105,9" fill="#F5B301"/>
+          </g>
+        </svg>
+      </span>
+      <span class="trust-rating-text"><strong>{{RATING}}</strong> from {{REVIEW_COUNT}} {{REVIEW_SOURCE}} reviews</span>
+    </div>
+    <div class="trust-reviews-grid" role="list">
+      <blockquote class="trust-review fade-in-up" role="listitem">
+        {{REVIEW_1}}<br><span class="review-author">-{{AUTHOR_1}}</span>
+      </blockquote>
+      <blockquote class="trust-review fade-in-up" role="listitem">
+        {{REVIEW_2}}<br><span class="review-author">-{{AUTHOR_2}}</span>
+      </blockquote>
+      <blockquote class="trust-review fade-in-up" role="listitem">
+        {{REVIEW_3}}<br><span class="review-author">-{{AUTHOR_3}}</span>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- VARIABLES TO REPLACE:
+  {{HERO_IMAGE_PATH}} - Hero background image
+  {{HERO_HEADLINE}} - Main headline
+  {{HERO_DESCRIPTION}} - Description text
+  {{PRIMARY_CTA_LINK}}, {{PRIMARY_CTA_TEXT}} - Primary CTA
+  {{SECONDARY_CTA_LINK}}, {{SECONDARY_CTA_TEXT}} - Secondary CTA
+  {{TRUST_HEADLINE}} - Trust section headline (e.g., "Trusted by 500+ Oklahoma City Homeowners")
+  {{RATING}} - Star rating (e.g., "5.0")
+  {{REVIEW_COUNT}} - Number of reviews
+  {{REVIEW_SOURCE}} - Review platform (e.g., "Google")
+  {{REVIEW_1}}, {{AUTHOR_1}} - First review and author
+  {{REVIEW_2}}, {{AUTHOR_2}} - Second review and author
+  {{REVIEW_3}}, {{AUTHOR_3}} - Third review and author
+-->
+
+

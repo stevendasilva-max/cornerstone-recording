@@ -1,0 +1,302 @@
+/* 
+  FOOTER - MYATT LAND GROUP STYLE
+  Professional 4-column footer with elegant styling
+  Requires: Font Awesome for social icons
+*/
+
+/* Variables - customize these! */
+:root {
+    --primary-color: #2C5530;
+    --accent-color: #D4A373;
+    --light-text: #FFFFFF;
+    --heading-font: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --body-font: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --transition-fast: 0.2s ease;
+}
+
+/* Footer Container */
+footer {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    padding: 4rem 2rem 2rem;
+    font-family: var(--body-font);
+}
+
+/* Footer Grid */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Logo Column */
+.footer-logo {
+    display: flex;
+    align-items: flex-start;
+}
+
+.footer-logo img {
+    height: 90px !important;
+    width: auto !important;
+    max-width: none !important;
+    transition: transform 0.3s ease;
+    /* Invert logo to white on dark background */
+    mix-blend-mode: screen;
+    filter: brightness(0) invert(1);
+}
+
+.footer-logo img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Column */
+.footer-contact {
+    text-align: center;
+}
+
+.footer-contact h3 {
+    color: var(--light-text);
+    margin-bottom: 1.5rem;
+    font-size: 1.25rem;
+    font-family: var(--heading-font);
+}
+
+.footer-contact p {
+    margin-bottom: 0.75rem;
+}
+
+.footer-contact a {
+    color: var(--light-text);
+    text-decoration: none;
+    transition: var(--transition-fast);
+    font-size: 1.1rem;
+}
+
+.footer-contact a:hover {
+    color: var(--accent-color);
+}
+
+/* Links Column */
+.footer-links {
+    text-align: center;
+}
+
+.footer-links h3 {
+    color: var(--light-text);
+    margin-bottom: 1.5rem;
+    font-size: 1.25rem;
+    font-family: var(--heading-font);
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+    color: var(--light-text);
+    text-decoration: none;
+    transition: var(--transition-fast);
+    font-size: 1.1rem;
+}
+
+.footer-links a:hover {
+    color: var(--accent-color);
+}
+
+/* Social Column */
+.footer-social {
+    text-align: center;
+}
+
+.footer-social h3 {
+    color: var(--light-text);
+    margin-bottom: 1.5rem;
+    font-size: 1.25rem;
+    font-family: var(--heading-font);
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: var(--accent-color);
+    color: var(--light-text);
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    background-color: var(--light-text);
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+.social-link i {
+    font-size: 1.1rem;
+}
+
+/* Partner/Affiliate Logo (Optional) */
+.west-main-logo {
+    margin-top: 2rem;
+}
+
+.west-main-logo img {
+    max-width: 150px;
+    height: auto;
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+.west-main-logo img:hover {
+    opacity: 1;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    color: var(--light-text);
+    margin-bottom: 0.5rem;
+}
+
+/* Builder Credit (Optional) */
+.evolve-credit {
+    font-size: 0.75rem !important;
+    opacity: 0.6 !important;
+    margin-top: 0.5rem !important;
+    color: var(--light-text) !important;
+}
+
+.evolve-credit a {
+    color: var(--light-text) !important;
+    text-decoration: none;
+    transition: opacity var(--transition-fast);
+}
+
+.evolve-credit a:hover {
+    opacity: 0.8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    footer {
+        padding: 3rem 1rem 2rem;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+        padding: 0 1rem;
+    }
+
+    .footer-logo {
+        justify-content: center;
+        order: 1;
+    }
+
+    .footer-contact {
+        order: 2;
+    }
+
+    .footer-links {
+        order: 3;
+    }
+
+    .footer-social {
+        order: 4;
+        text-align: center;
+    }
+
+    .footer-contact h3,
+    .footer-links h3,
+    .footer-social h3 {
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+    }
+
+    .footer-contact p {
+        margin-bottom: 0.5rem;
+        font-size: 1rem;
+    }
+
+    .footer-contact a {
+        font-size: 1rem;
+    }
+
+    .footer-links a {
+        font-size: 1rem;
+    }
+
+    .social-links {
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+
+    .social-link {
+        width: 35px;
+        height: 35px;
+    }
+
+    .social-link i {
+        font-size: 1rem;
+    }
+
+    .west-main-logo {
+        margin-top: 1.5rem;
+    }
+
+    .west-main-logo img {
+        max-width: 120px;
+    }
+
+    .footer-bottom {
+        margin-top: 2rem;
+        padding: 0 1rem;
+    }
+
+    .footer-bottom p {
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Tablet View */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .footer-logo {
+        grid-column: 1 / -1;
+        justify-content: center;
+    }
+}
+
+

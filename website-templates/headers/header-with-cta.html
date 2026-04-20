@@ -1,0 +1,40 @@
+<!-- 
+  HEADER WITH PROMINENT CTA
+  Header with logo, navigation, and prominent phone/CTA button
+  Best for: Service businesses that want to drive phone calls
+-->
+<header class="site-header" role="banner">
+  <div class="header-inner full-width">
+    <div class="header-left">
+      <a href="index.html" class="logo-link" aria-label="{{BUSINESS_NAME}} Home">
+        <img src="{{LOGO_PATH}}" alt="{{BUSINESS_NAME}} logo" class="logo">
+      </a>
+    </div>
+    <div class="header-right">
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="{{LINK_1_URL}}">{{LINK_1_TEXT}}</a></li>
+          <li><a href="{{LINK_2_URL}}">{{LINK_2_TEXT}}</a></li>
+          <li><a href="{{LINK_3_URL}}">{{LINK_3_TEXT}}</a></li>
+        </ul>
+      </nav>
+      <a href="tel:{{PHONE_NUMBER}}" class="header-cta cta" aria-label="Call {{BUSINESS_NAME}}">{{CTA_TEXT}}</a>
+      <button id="hamburger" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- VARIABLES TO REPLACE:
+  {{LOGO_PATH}} - Path to your logo image
+  {{BUSINESS_NAME}} - Your business name
+  {{PHONE_NUMBER}} - Phone number without formatting (e.g., "4055551234")
+  {{LINK_1_URL}}, {{LINK_1_TEXT}} - Navigation links
+  {{LINK_2_URL}}, {{LINK_2_TEXT}}
+  {{LINK_3_URL}}, {{LINK_3_TEXT}}
+  {{CTA_TEXT}} - CTA button text (e.g., "Call Us", "Get Quote")
+-->
+
+

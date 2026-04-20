@@ -1,0 +1,57 @@
+<!-- 
+  BEFORE/AFTER IMAGE SLIDER (from streakerswindow)
+  Interactive drag-to-compare slider for before/after photos
+  Best for: Showcasing transformation results (cleaning, remodeling, etc.)
+  Requires: before-after-slider.css and before-after-slider.js
+-->
+<section class="before-after-gallery" aria-label="Before and After Results">
+    <div class="before-after-heading">
+        <h2 style="text-align: center;">{{SECTION_TITLE}}</h2>
+        <p style="text-align: center; margin-top: 1rem;">{{SECTION_DESCRIPTION}}</p>
+    </div>
+    <div class="before-after-sliders">
+        <!-- Slider 1 -->
+        <div class="before-after-slider">
+            <h3>{{SLIDER_1_TITLE}}</h3>
+            <div class="slider-container">
+                <img src="{{BEFORE_IMAGE_1}}" alt="{{BEFORE_ALT_1}}" class="before-img" loading="eager">
+                <img src="{{AFTER_IMAGE_1}}" alt="{{AFTER_ALT_1}}" class="after-img" loading="eager">
+                <div class="slider-handle" tabindex="0" role="slider" aria-label="Before and after slider"></div>
+            </div>
+        </div>
+        
+        <!-- Slider 2 (Optional - remove if not needed) -->
+        <div class="before-after-slider">
+            <h3>{{SLIDER_2_TITLE}}</h3>
+            <div class="slider-container">
+                <img src="{{BEFORE_IMAGE_2}}" alt="{{BEFORE_ALT_2}}" class="before-img" loading="eager">
+                <img src="{{AFTER_IMAGE_2}}" alt="{{AFTER_ALT_2}}" class="after-img" loading="eager">
+                <div class="slider-handle" tabindex="0" role="slider" aria-label="Before and after slider"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VARIABLES TO REPLACE:
+  {{SECTION_TITLE}} - Main section heading (e.g., "See the Difference")
+  {{SECTION_DESCRIPTION}} - Section description
+  {{SLIDER_X_TITLE}} - Title for each slider
+  {{BEFORE_IMAGE_X}} - Path to before image
+  {{BEFORE_ALT_X}} - Alt text for before image
+  {{AFTER_IMAGE_X}} - Path to after image
+  {{AFTER_ALT_X}} - Alt text for after image
+  
+  USAGE:
+  1. Include before-after-slider.css in your CSS
+  2. Include before-after-slider.js at the end of your page
+  3. Replace all variables with your content
+  4. Add or remove sliders as needed (duplicate the before-after-slider div)
+  
+  FEATURES:
+  - Click and drag to compare
+  - Touch-enabled for mobile
+  - Keyboard accessible (use arrow keys when focused)
+  - Smooth, performant animation
+-->
+
+

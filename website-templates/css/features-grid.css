@@ -1,0 +1,149 @@
+/* 
+  FEATURES/BENEFITS GRID STYLES (from edmond-concrete)
+  Clean, professional features display
+*/
+
+/* Variables - customize these! */
+:root {
+    --primary-color: #022A53;
+    --accent-color: #FECC00;
+    --text-color: #1A1A1A;
+    --text-light: #575760;
+    --background-alt: #f7f8f9;
+}
+
+/* Features Section */
+.features {
+    padding: 4rem 1rem;
+    background: var(--background-alt);
+}
+
+.features h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 2.2rem;
+}
+
+.features .text-center {
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin: 1.5rem auto 3rem;
+    max-width: 900px;
+    color: var(--text-light);
+}
+
+/* Feature Grid */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Individual Feature Item */
+.feature-item {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Feature Icon */
+.feature-icon {
+    color: var(--accent-color);
+    width: 48px !important;
+    height: 48px !important;
+    margin-bottom: 1.5rem;
+    stroke-width: 2;
+}
+
+/* Feature Title */
+.feature-item h3 {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+/* Feature Description */
+.feature-item p {
+    color: var(--text-light);
+    line-height: 1.6;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Tablet View (2 columns) */
+@media (max-width: 900px) and (min-width: 601px) {
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile View (1 column) */
+@media (max-width: 600px) {
+    .features {
+        padding: 3rem 1rem;
+    }
+    
+    .features h2 {
+        font-size: 1.75rem;
+    }
+    
+    .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .feature-item {
+        padding: 1.5rem 1rem;
+    }
+    
+    .feature-icon {
+        width: 40px !important;
+        height: 40px !important;
+    }
+    
+    .feature-item h3 {
+        font-size: 1.15rem;
+    }
+}
+
+/* Optional: Alternate Style with Left-Aligned Text */
+.feature-item.left-align {
+    text-align: left;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.feature-item.left-align .feature-icon {
+    flex-shrink: 0;
+}
+
+.feature-item.left-align div {
+    flex: 1;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .feature-item {
+        transition: none;
+    }
+    
+    .feature-item:hover {
+        transform: none;
+    }
+}
+
+

@@ -1,0 +1,200 @@
+/* 
+  CONTACT FORM STYLES
+  Clean, accessible form styles
+*/
+
+/* Variables - customize these! */
+:root {
+    --primary-color: #022A53;
+    --accent-color: #FECC00;
+    --off-white: #FAF9F6;
+    --text-color: #1A1A1A;
+    --border-color: #E5E5E5;
+    --white: #FFFFFF;
+    --space-2: 0.5rem;
+    --space-3: 1rem;
+    --space-4: 1.5rem;
+    --space-5: 2rem;
+    --space-6: 3rem;
+    --space-8: 6rem;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --transition-normal: 300ms ease;
+}
+
+/* Contact Section */
+.contact {
+    padding: var(--space-8) 0;
+    background-color: var(--off-white);
+    position: relative;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: var(--space-4);
+    color: var(--primary-color);
+}
+
+.contact > .container > p {
+    text-align: center;
+    margin-bottom: var(--space-6);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Form Container */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: var(--space-4);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: var(--space-2);
+    font-weight: 500;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-group label i {
+    color: var(--accent-color);
+}
+
+/* Input Fields */
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: var(--space-3);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all var(--transition-normal);
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(254, 204, 0, 0.1);
+}
+
+/* Textarea */
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Submit Button */
+.contact-form button[type="submit"],
+.contact-form .button,
+.contact-form .btn-primary {
+    width: 100%;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    border: none;
+    padding: var(--space-3) var(--space-5);
+    font-size: 1.125rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.contact-form button[type="submit"]:hover,
+.contact-form .button:hover,
+.contact-form .btn-primary:hover {
+    background-color: #E6B800;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.contact-form button[type="submit"]:active,
+.contact-form .button:active,
+.contact-form .btn-primary:active {
+    transform: translateY(0);
+}
+
+/* Icon in Button */
+.contact-form button i,
+.contact-form .button i {
+    width: 18px;
+    height: 18px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .contact {
+        padding: var(--space-6) 0;
+    }
+    
+    .contact-form {
+        padding: var(--space-4);
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .form-group input,
+    .form-group textarea,
+    .form-group select,
+    .contact-form button {
+        transition: none;
+    }
+    
+    .contact-form button:hover {
+        transform: none;
+    }
+}
+
+/* Loading State (Optional) */
+.contact-form button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Success Message (Optional) */
+.form-success {
+    background-color: #28a745;
+    color: white;
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+    text-align: center;
+    margin-top: var(--space-3);
+}
+
+/* Error Message (Optional) */
+.form-error {
+    background-color: #dc3545;
+    color: white;
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+    text-align: center;
+    margin-top: var(--space-3);
+}
+
+

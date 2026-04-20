@@ -1,0 +1,73 @@
+<!-- 
+  TRUST SIGNALS & TESTIMONIALS SECTION (from streakerswindow)
+  Displays rating, review count, and testimonial cards
+  Best for: Building credibility and trust
+  Requires: trust-signals-section.css
+-->
+<section class="trust-social-proof" aria-label="Trust and Social Proof">
+    <div class="trust-container">
+        <h2 class="trust-headline">{{TRUST_HEADLINE}}</h2>
+        <div class="trust-rating-row">
+            <span class="trust-stars" aria-label="5 out of 5 stars">
+                <svg width="120" height="24" viewBox="0 0 120 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <g>
+                        <polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" fill="#F5B301"/>
+                        <polygon points="36,2 39,9 46,9 40,14 42,21 36,17 30,21 32,14 26,9 33,9" fill="#F5B301"/>
+                        <polygon points="60,2 63,9 70,9 64,14 66,21 60,17 54,21 56,14 50,9 57,9" fill="#F5B301"/>
+                        <polygon points="84,2 87,9 94,9 88,14 90,21 84,17 78,21 80,14 74,9 81,9" fill="#F5B301"/>
+                        <polygon points="108,2 111,9 118,9 112,14 114,21 108,17 102,21 104,14 98,9 105,9" fill="#F5B301"/>
+                    </g>
+                </svg>
+            </span>
+            <span class="trust-rating-text"><strong>{{RATING}}</strong> from {{REVIEW_COUNT}} {{REVIEW_SOURCE}} reviews</span>
+        </div>
+        <div class="trust-reviews-grid" role="list">
+            <!-- Testimonial 1 -->
+            <blockquote class="trust-review fade-in-up" role="listitem">
+                {{TESTIMONIAL_1}}<br><span class="review-author">-{{AUTHOR_1}}</span>
+            </blockquote>
+            
+            <!-- Testimonial 2 -->
+            <blockquote class="trust-review fade-in-up" role="listitem">
+                {{TESTIMONIAL_2}}<br><span class="review-author">-{{AUTHOR_2}}</span>
+            </blockquote>
+            
+            <!-- Testimonial 3 -->
+            <blockquote class="trust-review fade-in-up" role="listitem">
+                {{TESTIMONIAL_3}}<br><span class="review-author">-{{AUTHOR_3}}</span>
+            </blockquote>
+            
+            <!-- Testimonial 4 (Hidden on mobile) -->
+            <blockquote class="trust-review fade-in-up" role="listitem">
+                {{TESTIMONIAL_4}}<br><span class="review-author">-{{AUTHOR_4}}</span>
+            </blockquote>
+            
+            <!-- Testimonial 5 (Hidden on mobile) -->
+            <blockquote class="trust-review fade-in-up" role="listitem">
+                {{TESTIMONIAL_5}}<br><span class="review-author">-{{AUTHOR_5}}</span>
+            </blockquote>
+            
+            <!-- Testimonial 6 (Hidden on mobile) -->
+            <blockquote class="trust-review fade-in-up" role="listitem">
+                {{TESTIMONIAL_6}}<br><span class="review-author">-{{AUTHOR_6}}</span>
+            </blockquote>
+        </div>
+    </div>
+</section>
+
+<!-- VARIABLES TO REPLACE:
+  {{TRUST_HEADLINE}} - Main headline (e.g., "Trusted by 500+ Oklahoma City Homeowners Since 2019")
+  {{RATING}} - Star rating number (e.g., "5.0")
+  {{REVIEW_COUNT}} - Number of reviews (e.g., "48")
+  {{REVIEW_SOURCE}} - Review platform (e.g., "Google")
+  {{TESTIMONIAL_X}} - Testimonial text
+  {{AUTHOR_X}} - Testimonial author name
+  
+  USAGE:
+  1. Include trust-signals-section.css in your CSS
+  2. Replace all variables with your content
+  3. Add or remove testimonial cards as needed
+  4. Reviews 4-6 automatically hide on mobile to keep it clean
+-->
+
+

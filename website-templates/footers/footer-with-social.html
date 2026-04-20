@@ -1,0 +1,58 @@
+<!-- 
+  FOOTER WITH SOCIAL LINKS
+  Footer with business info, contact details, and social media links
+  Best for: Businesses active on social media
+-->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-section footer-about">
+      <img src="{{LOGO_PATH}}" alt="{{BUSINESS_NAME}}" class="footer-logo" width="120">
+      <p>{{BUSINESS_DESCRIPTION}}</p>
+    </div>
+    
+    <div class="footer-section footer-contact">
+      <h3>Contact Info</h3>
+      <p><i data-lucide="map-pin"></i> {{ADDRESS}}</p>
+      <p><i data-lucide="phone"></i> <a href="tel:{{PHONE_NUMBER}}">{{PHONE_DISPLAY}}</a></p>
+      <p><i data-lucide="mail"></i> <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+      <p><i data-lucide="clock"></i> {{HOURS}}</p>
+    </div>
+    
+    <div class="footer-section footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <a href="{{FACEBOOK_URL}}" aria-label="Facebook" target="_blank" rel="noopener">
+          <i data-lucide="facebook"></i>
+        </a>
+        <a href="{{INSTAGRAM_URL}}" aria-label="Instagram" target="_blank" rel="noopener">
+          <i data-lucide="instagram"></i>
+        </a>
+        <a href="{{YELP_URL}}" aria-label="Yelp" target="_blank" rel="noopener">
+          <i data-lucide="star"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>&copy; {{YEAR}} {{BUSINESS_NAME}} - {{TAGLINE}}. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- VARIABLES TO REPLACE:
+  {{LOGO_PATH}} - Path to footer logo
+  {{BUSINESS_NAME}} - Your business name
+  {{BUSINESS_DESCRIPTION}} - Short business description
+  {{ADDRESS}} - Full business address
+  {{PHONE_NUMBER}} - Phone without formatting
+  {{PHONE_DISPLAY}} - Phone with formatting
+  {{EMAIL}} - Business email address
+  {{HOURS}} - Business hours
+  {{FACEBOOK_URL}} - Facebook page URL
+  {{INSTAGRAM_URL}} - Instagram profile URL
+  {{YELP_URL}} - Yelp page URL
+  {{YEAR}} - Current year
+  {{TAGLINE}} - Business tagline
+-->
+
+
